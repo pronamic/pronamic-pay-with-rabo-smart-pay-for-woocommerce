@@ -4,7 +4,7 @@ Tags: pronamic, pay, rabobank, woo, woocommerce
 Requires at least: 5.9
 Tested up to: 7.1
 Requires PHP: 8.3
-Stable tag: 1.9.1
+Stable tag: 1.9.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -75,6 +75,24 @@ Discover all the benefits of Pronamic Pay Premium at [https://www.pronamicpay.co
 <!-- Start changelog -->
 
 ### [Unreleased]
+
+### [1.9.2] - 2026-12-23
+
+#### Changed
+
+- Updated the PayPal and Triodos Bank logos to their new branding.
+- The plugin package is considerably smaller, because the Triodos Bank card background no longer contains a 2.2 MB image.
+
+#### Composer
+
+- Changed `wp-pay/core` from `v4.35.0` to `v4.37.1`.
+	Release notes: https://github.com/pronamic/wp-pay-core/releases/tag/v4.37.1
+- Changed `pronamic/wp-pay-logos` from `v2.3.2` to `v2.3.4`.
+	Release notes: https://github.com/pronamic/wp-pay-logos/releases/tag/v2.3.4
+
+Full set of changes: [`1.9.1...1.9.2`][1.9.2]
+
+[1.9.2]: https://github.com/pronamic/pronamic-pay-with-rabo-smart-pay-for-woocommerce/compare/v1.9.1...v1.9.2
 
 ### [1.9.1] - 2026-11-24
 
