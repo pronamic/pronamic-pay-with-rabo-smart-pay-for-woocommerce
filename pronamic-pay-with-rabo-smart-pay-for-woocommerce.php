@@ -21,7 +21,7 @@
  * GitHub URI: https://github.com/pronamic/wp-pronamic-pay-with-rabo-smart-pay-for-woocommerce
  *
  * WC requires at least: 8.0
- * WC tested up to: 8.0
+ * WC tested up to: 11.4
  *
  * @author    Pronamic <info@pronamic.eu>
  * @copyright 2005-2026 Pronamic
